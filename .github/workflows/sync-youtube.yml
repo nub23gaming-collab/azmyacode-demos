@@ -1,0 +1,37 @@
+name: Sync YouTube Releases
+
+on:
+  schedule:
+    # Runs every 2 hours (00:00, 02:00, ... UTC)
+    - cron: '0 */2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Sync released demos with YouTube RSS & publishDate
+        run: node scripts/sync-releases.mjs
+
+      - name: Commit and push updated gallery/README
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add demos.json README.md index.html
+            git commit -m "chore: sync YouTube releases"
+            git push
+          else
+            echo "No release changes."
+          fi

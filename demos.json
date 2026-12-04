@@ -1,0 +1,304 @@
+{
+  "github": {
+    "username": "nub23gaming-collab",
+    "repo": "azmyacode-demos",
+    "branch": "main",
+    "exportDir": "../azmyacode-demos",
+    "repoUrl": "https://github.com/nub23gaming-collab/azmyacode-demos",
+    "pagesUrl": "https://nub23gaming-collab.github.io/azmyacode-demos"
+  },
+  "categories": [
+    {
+      "id": "css-3d",
+      "label": "CSS 3D",
+      "description": "Pure CSS 3D geometry, perspective transforms, and hardware-accelerated motion."
+    },
+    {
+      "id": "ui-interactions",
+      "label": "UI Interactions",
+      "description": "Micro-interactions, glassmorphism, pointer tracking, and tactile UI experiments."
+    },
+    {
+      "id": "python-algorithms",
+      "label": "Python Algorithms",
+      "description": "Visual algorithms, sorting races, pathfinding, and recursive geometry in Python."
+    },
+    {
+      "id": "angular-typescript",
+      "label": "Angular & TypeScript",
+      "description": "Modern reactive frontend architecture with Angular Signals and TypeScript."
+    }
+  ],
+  "demos": [
+    {
+      "projectSlug": "short-10-angular-signals",
+      "demoSlug": "angular-signals",
+      "category": "angular-typescript",
+      "title": "Clean Up Messy Angular State in 10 Seconds with Signals",
+      "description": "Refactor verbose RxJS subscriptions into clean, reactive Angular state using signal() and computed(). Fine-grained reactivity with zero memory leaks.",
+      "files": [
+        "state.ts"
+      ],
+      "hasWebDemo": false,
+      "publishDate": null,
+      "youtubeUrl": null,
+      "released": true
+    },
+    {
+      "projectSlug": "2026-12-21-short-3d-flip-card",
+      "demoSlug": "3d-flip-card",
+      "category": "css-3d",
+      "title": "3D Flipping Holiday Greeting Card in Pure CSS (Zero JS!)",
+      "description": "Build a smooth 3D flipping holiday greeting card in pure HTML & CSS — zero JavaScript required! Learn how perspective: 1000px, transform-style: preserve-3d, and backface-visibility: hidden work together for a crisp Y-axis card flip on hover.",
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "hasWebDemo": true,
+      "publishDate": "2026-12-21",
+      "youtubeUrl": null,
+      "released": false
+    },
+    {
+      "projectSlug": "2026-12-16-short-3d-gift-box",
+      "demoSlug": "3d-gift-box",
+      "category": "css-3d",
+      "title": "Interactive 3D Christmas Gift Box Opening in Pure CSS",
+      "description": "Build an interactive 3D Christmas gift box that pops open with a spring-loaded lid and glowing cyan surprise on hover — 100% pure HTML & CSS, zero JavaScript!",
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "hasWebDemo": true,
+      "publishDate": "2026-12-16",
+      "youtubeUrl": null,
+      "released": false
+    },
+    {
+      "projectSlug": "2026-12-20-short-christmas-ornament",
+      "demoSlug": "christmas-ornament",
+      "category": "css-3d",
+      "title": "3D Glossy Christmas Bauble Ornament in Pure CSS (Sunday Bonus!)",
+      "description": "Sunday Bonus Build! Create a glossy 3D swinging Christmas bauble ornament using pure CSS radial-gradient sphere shading, specular highlights, and pendulum rotation — zero JavaScript!",
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "hasWebDemo": true,
+      "publishDate": "2026-12-20",
+      "youtubeUrl": null,
+      "released": false
+    },
+    {
+      "projectSlug": "2026-12-14-short-christmas-tree",
+      "demoSlug": "christmas-tree",
+      "category": "css-3d",
+      "title": "Pure CSS 3D Rotating Christmas Tree (Zero JavaScript!)",
+      "description": "Build a glowing 3D rotating Christmas tree in pure HTML & CSS — zero JavaScript, zero Three.js! Using perspective: 1000px, transform-style: preserve-3d, and 10 dashed rings tilted 75 degrees on the X-axis with CSS custom properties.",
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "hasWebDemo": true,
+      "publishDate": "2026-12-14",
+      "youtubeUrl": null,
+      "released": false
+    },
+    {
+      "projectSlug": "short-02-css-3d-neon-hologram",
+      "demoSlug": "neon-hologram",
+      "category": "css-3d",
+      "title": "Turn Flat HTML Text Into a 3D Neon Hologram (Pure CSS)",
+      "description": "Transform plain HTML typography into a glowing 3D neon hologram with layered CSS text-shadow, rotateY keyframes, and glossy floor reflections—no WebGL needed.",
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "hasWebDemo": true,
+      "publishDate": null,
+      "youtubeUrl": null,
+      "released": true
+    },
+    {
+      "projectSlug": "short-01-css-3d-rubiks-cube",
+      "demoSlug": "rubiks-cube",
+      "category": "css-3d",
+      "title": "Floating 3D Rubik's Cube in Pure CSS (Zero JavaScript!)",
+      "description": "Build a floating 3D Rubik's cube using pure HTML & CSS—zero JavaScript or external 3D libraries required! Learn how transform-style: preserve-3d, rotateX, rotateY, and translateZ work together at 60fps.",
+      "files": [
+        "index.html",
+        "script.js",
+        "style.css"
+      ],
+      "hasWebDemo": true,
+      "publishDate": null,
+      "youtubeUrl": "https://www.youtube.com/shorts/cdqz3SMjiXg",
+      "released": true
+    },
+    {
+      "projectSlug": "short-03-css-3d-solar-system",
+      "demoSlug": "solar-system",
+      "category": "css-3d",
+      "title": "3D Orbiting Solar System in 30 Lines of Pure CSS Math",
+      "description": "Create a smooth 3D orbiting solar system natively in the browser using pure CSS perspective, rotateX tilt, and counter-rotating keyframe animations.",
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "hasWebDemo": true,
+      "publishDate": null,
+      "youtubeUrl": null,
+      "released": true
+    },
+    {
+      "projectSlug": "short-08-astar-pathfinding",
+      "demoSlug": "astar-pathfinding",
+      "category": "python-algorithms",
+      "title": "How Game AI Finds the Shortest Path in Milliseconds (A* Visualized)",
+      "description": "See how A* (A-Star) pathfinding calculates heuristic distance to navigate complex mazes and find the shortest path in milliseconds—visualized in Python.",
+      "files": [
+        "main.py"
+      ],
+      "hasWebDemo": false,
+      "publishDate": null,
+      "youtubeUrl": null,
+      "released": true
+    },
+    {
+      "projectSlug": "short-07-bubble-vs-quick-sort",
+      "demoSlug": "bubble-vs-quick-sort",
+      "category": "python-algorithms",
+      "title": "Bubble Sort vs. Quick Sort: Watch & Listen to the Difference!",
+      "description": "Side-by-side audio-visual comparison of Bubble Sort O(n^2) vs. Quick Sort O(n log n) built in Python. Watch and hear how divide-and-conquer outperforms naive swapping.",
+      "files": [
+        "main.py"
+      ],
+      "hasWebDemo": false,
+      "publishDate": null,
+      "youtubeUrl": null,
+      "released": true
+    },
+    {
+      "projectSlug": "short-09-koch-snowflake-recursion",
+      "demoSlug": "koch-snowflake-recursion",
+      "category": "python-algorithms",
+      "title": "Pure Recursion Creating Infinite Geometric Beauty (Koch Snowflake)",
+      "description": "Watch recursive geometry transform a simple triangle into an intricate Koch Snowflake fractal in Python. Where mathematics meets visual art.",
+      "files": [
+        "main.py"
+      ],
+      "hasWebDemo": false,
+      "publishDate": null,
+      "youtubeUrl": null,
+      "released": true
+    },
+    {
+      "projectSlug": "2026-12-19-short-candy-cane-bar",
+      "demoSlug": "candy-cane-bar",
+      "category": "ui-interactions",
+      "title": "Candy Cane Striped Progress Bar Animation in Pure CSS",
+      "description": "Build a smooth, seamless Candy Cane striped progress bar animation using only 2 divs and a 45-degree repeating-linear-gradient in pure CSS — zero JavaScript!",
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "hasWebDemo": true,
+      "publishDate": "2026-12-19",
+      "youtubeUrl": null,
+      "released": false
+    },
+    {
+      "projectSlug": "2026-12-15-short-falling-snow",
+      "demoSlug": "falling-snow",
+      "category": "ui-interactions",
+      "title": "Realistic Parallax Falling Snow in Pure CSS (3 Divs Only!)",
+      "description": "Create realistic multi-depth parallax falling snow using only 3 HTML divs and pure CSS radial-gradient tiles — zero canvas, zero JavaScript, and ultra-lightweight 60fps performance!",
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "hasWebDemo": true,
+      "publishDate": "2026-12-15",
+      "youtubeUrl": null,
+      "released": false
+    },
+    {
+      "projectSlug": "short-04-glowing-spotlight-card",
+      "demoSlug": "glowing-spotlight-card",
+      "category": "ui-interactions",
+      "title": "How Modern Websites Build That Glowing Spotlight Card Border",
+      "description": "Learn the exact UI engineering technique behind the Linear & Vercel style cursor-tracking spotlight border using CSS custom properties (--x, --y) and radial gradients.",
+      "files": [
+        "index.html",
+        "script.js",
+        "style.css"
+      ],
+      "hasWebDemo": true,
+      "publishDate": null,
+      "youtubeUrl": null,
+      "released": true
+    },
+    {
+      "projectSlug": "short-06-holographic-glass-card",
+      "demoSlug": "holographic-glass-card",
+      "category": "ui-interactions",
+      "title": "Holographic Glassmorphism Card That Reacts to Your Cursor",
+      "description": "Craft a tactile dark-mode glassmorphism credit card with 3D cursor tilt (rotateX/rotateY) and dynamic holographic light reflections.",
+      "files": [
+        "index.html",
+        "script.js",
+        "style.css"
+      ],
+      "hasWebDemo": true,
+      "publishDate": null,
+      "youtubeUrl": null,
+      "released": true
+    },
+    {
+      "projectSlug": "short-05-magnetic-spring-button",
+      "demoSlug": "magnetic-spring-button",
+      "category": "ui-interactions",
+      "title": "Stop Using Boring Buttons: Magnetic Spring Physics in 10 Lines",
+      "description": "Upgrade static UI buttons with tactile magnetic cursor physics and smooth spring snap-back transitions. Small micro-interactions make modern interfaces feel alive.",
+      "files": [
+        "index.html",
+        "script.js",
+        "style.css"
+      ],
+      "hasWebDemo": true,
+      "publishDate": null,
+      "youtubeUrl": null,
+      "released": true
+    },
+    {
+      "projectSlug": "2026-12-18-short-snow-globe",
+      "demoSlug": "snow-globe",
+      "category": "ui-interactions",
+      "title": "Glassmorphism Snow Globe UI Card with 3D Pointer Tilt",
+      "description": "Build an interactive Glassmorphism Snow Globe UI Card with frosted backdrop-filter blur, swirling CSS snowfall inside, and 3D pointer tilt mapping!",
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "hasWebDemo": true,
+      "publishDate": "2026-12-18",
+      "youtubeUrl": null,
+      "released": false
+    },
+    {
+      "projectSlug": "2026-12-17-short-string-lights",
+      "demoSlug": "string-lights",
+      "category": "ui-interactions",
+      "title": "Glowing Christmas String Lights Border in Pure CSS",
+      "description": "Add glowing festive Christmas string lights to any UI card border using pure CSS nth-child selectors, custom color variables, and staggered animation delays — zero JavaScript!",
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "hasWebDemo": true,
+      "publishDate": "2026-12-17",
+      "youtubeUrl": null,
+      "released": false
+    }
+  ]
+}
