@@ -1,0 +1,30 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #111315;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  perspective: 900px;
+}
+.holo {
+  position: relative;
+  font-size: clamp(64px, 12vw, 132px);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #f2f4f7;
+  transform: rotateX(18deg) rotateY(-14deg);
+  text-shadow:
+    1px 1px 0 #38bdf8,
+    2px 2px 0 #2ea6dd,
+    3px 3px 0 #248ec2,
+    4px 4px 0 #1b77a8,
+    5px 5px 0 #13608d,
+    6px 6px 0 #0c4b72,
+    0 0 28px rgba(56, 189, 248, 0.55);
+  animation: floatTilt 4s ease-in-out infinite alternate;
+}
+@keyframes floatTilt {
+  from { transform: rotateX(18deg) rotateY(-16deg) translateY(0); }
+  to   { transform: rotateX(10deg) rotateY(16deg) translateY(-10px); }
+}

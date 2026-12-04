@@ -1,0 +1,55 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #111315;
+  perspective: 900px;
+}
+.solar {
+  position: relative;
+  width: 340px;
+  height: 340px;
+  transform-style: preserve-3d;
+  transform: rotateX(66deg);
+}
+.sun {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fef08a, #d98a3c);
+  transform: translate(-50%, -50%) rotateX(-66deg);
+  box-shadow: 0 0 36px rgba(217, 138, 60, 0.7);
+}
+.orbit {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  border-radius: 50%;
+  border: 1px solid #2a2e35;
+  transform-style: preserve-3d;
+  animation: orbit var(--dur) linear infinite;
+}
+.o1 { width: 130px; height: 130px; margin: -65px; --dur: 4s; }
+.o2 { width: 220px; height: 220px; margin: -110px; --dur: 7s; }
+.o3 { width: 320px; height: 320px; margin: -160px; --dur: 11s; }
+.planet {
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  width: 16px;
+  height: 16px;
+  margin-left: -8px;
+  border-radius: 50%;
+  transform: rotateX(-66deg);
+}
+.p1 { background: #98a2b3; }
+.p2 { background: #4e8df5; width: 20px; height: 20px; }
+.p3 { background: #e06363; width: 18px; height: 18px; }
+@keyframes orbit {
+  from { transform: rotateZ(0deg); }
+  to   { transform: rotateZ(360deg); }
+}

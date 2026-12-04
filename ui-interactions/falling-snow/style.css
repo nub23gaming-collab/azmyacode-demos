@@ -1,0 +1,60 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #0e1726 0%, #162235 100%);
+  color: #f2f4f7;
+  font-family: system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+}
+.sky {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  display: grid;
+  place-items: center;
+}
+.snow {
+  position: absolute;
+  inset: -200px 0 0 0;
+  pointer-events: none;
+  background-repeat: repeat;
+}
+.layer-1 {
+  background-image:
+    radial-gradient(2px 2px at 20px 30px, #fff, transparent),
+    radial-gradient(2px 2px at 90px 120px, rgba(255,255,255,0.85), transparent),
+    radial-gradient(2px 2px at 160px 70px, #fff, transparent);
+  background-size: 200px 200px;
+  animation: fall 10s linear infinite;
+}
+.layer-2 {
+  background-image:
+    radial-gradient(3px 3px at 50px 80px, rgba(255,255,255,0.9), transparent),
+    radial-gradient(3px 3px at 180px 160px, rgba(255,255,255,0.75), transparent);
+  background-size: 260px 260px;
+  animation: fall 7s linear infinite;
+}
+.layer-3 {
+  background-image:
+    radial-gradient(4px 4px at 110px 40px, #fff, transparent),
+    radial-gradient(4px 4px at 240px 210px, rgba(255,255,255,0.9), transparent);
+  background-size: 320px 320px;
+  filter: blur(0.6px);
+  animation: fall 5s linear infinite;
+}
+.card {
+  position: relative;
+  z-index: 2;
+  padding: 28px 36px;
+  border-radius: 16px;
+  background: rgba(26, 29, 33, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(10px);
+  text-align: center;
+}
+.card h1 { font-size: 28px; margin-bottom: 6px; }
+.card p { color: #98a2b3; font-size: 14px; }
+@keyframes fall {
+  from { transform: translateY(0) translateX(0); }
+  to   { transform: translateY(200px) translateX(24px); }
+}

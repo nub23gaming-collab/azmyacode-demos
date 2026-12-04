@@ -1,0 +1,43 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  perspective: 1000px;
+  display: grid;
+  place-items: center;
+  background: #111315;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+.card {
+  width: 260px;
+  height: 340px;
+  position: relative;
+  transform-style: preserve-3d;
+  cursor: pointer;
+  transition: transform 0.8s cubic-bezier(.4,.2,.2,1);
+}
+.card:hover {
+  transform: rotateY(180deg);
+}
+.side {
+  position: absolute;
+  inset: 0;
+  border-radius: 18px;
+  backface-visibility: hidden;
+  padding: 28px;
+  display: grid;
+  place-content: center;
+  gap: 10px;
+  text-align: center;
+  border: 1px solid #2A2E35;
+}
+.front {
+  background: #1A1D21;
+  color: #4E8DF5;
+}
+.front p { color: #98A2B3; font-size: 14px; }
+.back {
+  background: #F6F5F1;
+  color: #111315;
+  transform: rotateY(180deg);
+}
+.back p { color: #4E8DF5; font-weight: 700; }

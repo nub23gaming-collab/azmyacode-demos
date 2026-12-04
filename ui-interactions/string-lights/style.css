@@ -1,0 +1,53 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #111315;
+}
+.strand {
+  display: flex;
+  gap: 38px;
+  list-style: none;
+  padding: 20px 36px;
+  border-top: 2px solid #2a2e35;
+}
+.bulb {
+  position: relative;
+  width: 18px;
+  height: 28px;
+  border-radius: 50% 50% 45% 45%;
+  background: #f59e0b;
+  box-shadow: 0 4px 22px rgba(245, 158, 11, 0.85);
+  animation: twinkle 1.8s ease-in-out infinite alternate;
+}
+.bulb::before {
+  content: '';
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  width: 10px;
+  height: 8px;
+  transform: translateX(-50%);
+  background: #3a404a;
+  border-radius: 2px;
+}
+.bulb:nth-child(2n) {
+  background: #4e8df5;
+  box-shadow: 0 4px 22px rgba(78, 141, 245, 0.85);
+  animation-delay: 0.45s;
+}
+.bulb:nth-child(3n) {
+  background: #4a9e7d;
+  box-shadow: 0 4px 22px rgba(74, 158, 125, 0.85);
+  animation-delay: 0.9s;
+}
+.bulb:nth-child(4n) {
+  background: #e06363;
+  box-shadow: 0 4px 22px rgba(224, 99, 99, 0.85);
+  animation-delay: 1.35s;
+}
+@keyframes twinkle {
+  from { opacity: 0.35; filter: brightness(0.7); }
+  to   { opacity: 1; filter: brightness(1.25); }
+}

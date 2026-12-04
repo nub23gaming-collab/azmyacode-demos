@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AzmyaCode — Creative Coding Demos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      background: #111315;
+      color: #F2F4F7;
+      font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+      line-height: 1.5;
+      padding: 48px 24px 80px;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid #2A2E35;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      letter-spacing: 0.14em;
+      color: #4E8DF5;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    h1 { font-size: clamp(28px, 4vw, 42px); letter-spacing: -0.02em; }
+    .sub { color: #98A2B3; margin-top: 8px; max-width: 620px; font-size: 15px; }
+    .header-links { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      border: 1px solid #2A2E35;
+      background: #1A1D21;
+      color: #F2F4F7;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .btn:hover { border-color: #4E8DF5; transform: translateY(-1px); }
+    .btn.primary { background: #4E8DF5; border-color: #4E8DF5; color: #0B1220; }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 24px;
+    }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid #2A2E35;
+      background: #1A1D21;
+      color: #98A2B3;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .pill:hover { color: #F2F4F7; border-color: #3E4551; }
+    .pill.active { background: #4E8DF5; border-color: #4E8DF5; color: #0B1220; }
+    .search {
+      width: 260px;
+      max-width: 100%;
+      padding: 9px 14px;
+      border-radius: 10px;
+      border: 1px solid #2A2E35;
+      background: #1A1D21;
+      color: #F2F4F7;
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+    }
+    .search:focus { border-color: #4E8DF5; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: #1A1D21;
+      border: 1px solid #2A2E35;
+      border-radius: 16px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .card:hover { border-color: #4E8DF5; transform: translateY(-2px); }
+    .tag {
+      display: inline-block;
+      align-self: flex-start;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #4E8DF5;
+      background: rgba(78, 141, 245, 0.12);
+      border: 1px solid rgba(78, 141, 245, 0.28);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .card h2 { font-size: 18px; line-height: 1.3; }
+    .card p { font-size: 14px; color: #98A2B3; flex: 1; }
+    .files {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      color: #98A2B3;
+    }
+    .files span {
+      background: #111315;
+      border: 1px solid #2A2E35;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+    .actions { display: flex; gap: 10px; margin-top: 4px; }
+    .actions a {
+      flex: 1;
+      text-align: center;
+      padding: 9px 12px;
+      border-radius: 9px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid #2A2E35;
+      color: #F2F4F7;
+      background: #111315;
+    }
+    .actions a.live { background: #4E8DF5; border-color: #4E8DF5; color: #0B1220; }
+    .actions a:hover { opacity: 0.92; }
+    footer {
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid #2A2E35;
+      color: #98A2B3;
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    footer a { color: #4E8DF5; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="kicker">@AZMYACODE · OPEN SOURCE DEMOS</div>
+        <h1>Creative Coding &amp; UI Experiments</h1>
+        <p class="sub">Clean, standalone HTML, CSS, JavaScript, Python, and Angular source code from the AzmyaCode YouTube channel.</p>
+      </div>
+      <div class="header-links">
+        <a class="btn primary" href="https://www.youtube.com/@azmyacode?sub_confirmation=1" target="_blank" rel="noopener">Subscribe @azmyacode</a>
+        <a class="btn" href="https://github.com/nub23gaming-collab/azmyacode-demos" target="_blank" rel="noopener">GitHub Repo</a>
+      </div>
+    </header>
+
+    <div class="controls">
+      <div class="pills" id="pills">
+        <button class="pill active" data-cat="all">All (18)</button>
+        <button class="pill" data-cat="css-3d">CSS 3D (7)</button>
+        <button class="pill" data-cat="ui-interactions">UI Interactions (7)</button>
+        <button class="pill" data-cat="python-algorithms">Python Algorithms (3)</button>
+        <button class="pill" data-cat="angular-typescript">Angular &amp; TypeScript (1)</button>
+      </div>
+      <input class="search" id="search" type="search" placeholder="Search demos (e.g. 3D, CSS, Python)..." />
+    </div>
+
+    <main class="grid" id="grid"></main>
+
+    <footer>
+      <span>Built by <a href="https://www.youtube.com/@azmyacode" target="_blank" rel="noopener">@azmyacode</a></span>
+      <span>Hosted on GitHub Pages · <a href="https://github.com/nub23gaming-collab/azmyacode-demos" target="_blank" rel="noopener">nub23gaming-collab/azmyacode-demos</a></span>
+    </footer>
+  </div>
+
+  <script>
+    const DEMOS = [
+  {
+    "title": "Clean Up Messy Angular State in 10 Seconds with Signals",
+    "description": "Refactor verbose RxJS subscriptions into clean, reactive Angular state using signal() and computed(). Fine-grained reactivity with zero memory leaks.",
+    "category": "angular-typescript",
+    "demoSlug": "angular-signals",
+    "files": [
+      "state.ts"
+    ],
+    "hasWebDemo": false,
+    "livePath": null,
+    "codeUrl": "https://github.com/nub23gaming-collab/azmyacode-demos/tree/main/angular-typescript/angular-signals"
+  },
+  {
+    "title": "3D Flipping Holiday Greeting Card in Pure CSS (Zero JS!)",
+    "description": "Build a smooth 3D flipping holiday greeting card in pure HTML & CSS — zero JavaScript required! Learn how perspective: 1000px, transform-style: preserve-3d, and backface-visibility: hidden work together for a crisp Y-axis card flip on hover.",
+    "category": "css-3d",
+    "demoSlug": "3d-flip-card",
+    "files": [
+      "index.html",
+      "style.css"
+    ],
+    "hasWebDemo": true,
+    "livePath": "./css-3d/3d-flip-card/",
+    "codeUrl": "https://github.com/nub23gaming-collab/azmyacode-demos/tree/main/css-3d/3d-flip-card"
+  },
+  {
+    "title": "Interactive 3D Christmas Gift Box Opening in Pure CSS",
+    "description": "Build an interactive 3D Christmas gift box that pops open with a spring-loaded lid and glowing cyan surprise on hover — 100% pure HTML & CSS, zero JavaScript!",
+    "category": "css-3d",
+    "demoSlug": "3d-gift-box",
+    "files": [
+      "index.html",
+      "style.css"
+    ],
+    "hasWebDemo": true,
+    "livePath": "./css-3d/3d-gift-box/",
+    "codeUrl": "https://github.com/nub23gaming-collab/azmyacode-demos/tree/main/css-3d/3d-gift-box"
+  },
+  {
+    "title": "3D Glossy Christmas Bauble Ornament in Pure CSS (Sunday Bonus!)",
+    "description": "Sunday Bonus Build! Create a glossy 3D swinging Christmas bauble ornament using pure CSS radial-gradient sphere shading, specular highlights, and pendulum rotation — zero JavaScript!",
+    "category": "css-3d",
+    "demoSlug": "christmas-ornament",
+    "files": [
+      "index.html",
+      "style.css"
+    ],
+    "hasWebDemo": true,
+    "livePath": "./css-3d/christmas-ornament/",
+    "codeUrl": "https://github.com/nub23gaming-collab/azmyacode-demos/tree/main/css-3d/christmas-ornament"
+  },
+  {
+    "title": "Pure CSS 3D Rotating Christmas Tree (Zero JavaScript!)",
+    "description": "Build a glowing 3D rotating Christmas tree in pure HTML & CSS — zero JavaScript, zero Three.js! Using perspective: 1000px, transform-style: preserve-3d, and 10 dashed rings tilted 75 degrees on the X-axis with CSS custom properties.",
+    "category": "css-3d",
+    "demoSlug": "christmas-tree",
+    "files": [
+      "index.html",
+      "style.css"
+    ],
+    "hasWebDemo": true,
+    "livePath": "./css-3d/christmas-tree/",
+    "codeUrl": "https://github.com/nub23gaming-collab/azmyacode-demos/tree/main/css-3d/christmas-tree"
+  },
+  {
+    "title": "Turn Flat HTML Text Into a 3D Neon Hologram (Pure CSS)",
+    "description": "Transform plain HTML typography into a glowing 3D neon hologram with layered CSS text-shadow, rotateY keyframes, and glossy floor reflections—no WebGL needed.",
+    "category": "css-3d",
+    "demoSlug": "neon-hologram",
+    "files": [
+      "index.html",
+      "style.css"
+    ],
+    "hasWebDemo": true,
+    "livePath": "./css-3d/neon-hologram/",
+    "codeUrl": "https://github.com/nub23gaming-collab/azmyacode-demos/tree/main/css-3d/neon-hologram"
+  },
+  {
+    "title": "Floating 3D Rubik's Cube in Pure CSS (Zero JavaScript!)",
+    "description": "Build a floating 3D Rubik's cube using pure HTML & CSS—zero JavaScript or external 3D libraries required! Learn how transform-style: preserve-3d, rotateX, rotateY, and translateZ work together at 60fps.",
+    "category": "css-3d",
+    "demoSlug": "rubiks-cube",
+    "files": [
+      "index.html",
+      "script.js",
+      "style.css"
+    ],
+    "hasWebDemo": true,
+    "livePath": "./css-3d/rubiks-cube/",
+    "codeUrl": "https://github.com/nub23gaming-collab/azmyacode-demos/tree/main/css-3d/rubiks-cube"
+  },
+  {
+    "title": "3D Orbiting Solar System in 30 Lines of Pure CSS Math",
+    "description": "Create a smooth 3D orbiting solar system natively in the browser using pure CSS perspective, rotateX tilt, and counter-rotating keyframe animations.",
+    "category": "css-3d",
+    "demoSlug": "solar-system",
+    "files": [
+      "index.html",
+      "style.css"
+    ],
+    "hasWebDemo": true,
+    "livePath": "./css-3d/solar-system/",
+    "codeUrl": "https://github.com/nub23gaming-collab/azmyacode-demos/tree/main/css-3d/solar-system"
+  },
+  {
+    "title": "How Game AI Finds the Shortest Path in Milliseconds (A* Visualized)",
+    "description": "See how A* (A-Star) pathfinding calculates heuristic distance to navigate complex mazes and find the shortest path in milliseconds—visualized in Python.",
+    "category": "python-algorithms",
+    "demoSlug": "astar-pathfinding",
+    "files": [
+      "main.py"
+    ],
+    "hasWebDemo": false,
+    "livePath": null,
+    "codeUrl": "https://github.com/nub23gaming-collab/azmyacode-demos/tree/main/python-algorithms/astar-pathfinding"
+  },
+  {
+    "title": "Bubble Sort vs. Quick Sort: Watch & Listen to the Difference!",
+    "description": "Side-by-side audio-visual comparison of Bubble Sort O(n^2) vs. Quick Sort O(n log n) built in Python. Watch and hear how divide-and-conquer outperforms naive swapping.",
+    "category": "python-algorithms",
+    "demoSlug": "bubble-vs-quick-sort",
+    "files": [
+      "main.py"
+    ],
+    "hasWebDemo": false,
+    "livePath": null,
+    "codeUrl": "https://github.com/nub23gaming-collab/azmyacode-demos/tree/main/python-algorithms/bubble-vs-quick-sort"
+  },
+  {
+    "title": "Pure Recursion Creating Infinite Geometric Beauty (Koch Snowflake)",
+    "description": "Watch recursive geometry transform a simple triangle into an intricate Koch Snowflake fractal in Python. Where mathematics meets visual art.",
+    "category": "python-algorithms",
+    "demoSlug": "koch-snowflake-recursion",
+    "files": [
+      "main.py"
+    ],
+    "hasWebDemo": false,
+    "livePath": null,
+    "codeUrl": "https://github.com/nub23gaming-collab/azmyacode-demos/tree/main/python-algorithms/koch-snowflake-recursion"
+  },
+  {
+    "title": "Candy Cane Striped Progress Bar Animation in Pure CSS",
+    "description": "Build a smooth, seamless Candy Cane striped progress bar animation using only 2 divs and a 45-degree repeating-linear-gradient in pure CSS — zero JavaScript!",
+    "category": "ui-interactions",
+    "demoSlug": "candy-cane-bar",
+    "files": [
+      "index.html",
+      "style.css"
+    ],
+    "hasWebDemo": true,
+    "livePath": "./ui-interactions/candy-cane-bar/",
+    "codeUrl": "https://github.com/nub23gaming-collab/azmyacode-demos/tree/main/ui-interactions/candy-cane-bar"
+  },
+  {
+    "title": "Realistic Parallax Falling Snow in Pure CSS (3 Divs Only!)",
+    "description": "Create realistic multi-depth parallax falling snow using only 3 HTML divs and pure CSS radial-gradient tiles — zero canvas, zero JavaScript, and ultra-lightweight 60fps performance!",
+    "category": "ui-interactions",
+    "demoSlug": "falling-snow",
+    "files": [
+      "index.html",
+      "style.css"
+    ],
+    "hasWebDemo": true,
+    "livePath": "./ui-interactions/falling-snow/",
+    "codeUrl": "https://github.com/nub23gaming-collab/azmyacode-demos/tree/main/ui-interactions/falling-snow"
+  },
+  {
+    "title": "How Modern Websites Build That Glowing Spotlight Card Border",
+    "description": "Learn the exact UI engineering technique behind the Linear & Vercel style cursor-tracking spotlight border using CSS custom properties (--x, --y) and radial gradients.",
+    "category": "ui-interactions",
+    "demoSlug": "glowing-spotlight-card",
+    "files": [
+      "index.html",
+      "script.js",
+      "style.css"
+    ],
+    "hasWebDemo": true,
+    "livePath": "./ui-interactions/glowing-spotlight-card/",
+    "codeUrl": "https://github.com/nub23gaming-collab/azmyacode-demos/tree/main/ui-interactions/glowing-spotlight-card"
+  },
+  {
+    "title": "Holographic Glassmorphism Card That Reacts to Your Cursor",
+    "description": "Craft a tactile dark-mode glassmorphism credit card with 3D cursor tilt (rotateX/rotateY) and dynamic holographic light reflections.",
+    "category": "ui-interactions",
+    "demoSlug": "holographic-glass-card",
+    "files": [
+      "index.html",
+      "script.js",
+      "style.css"
+    ],
+    "hasWebDemo": true,
+    "livePath": "./ui-interactions/holographic-glass-card/",
+    "codeUrl": "https://github.com/nub23gaming-collab/azmyacode-demos/tree/main/ui-interactions/holographic-glass-card"
+  },
+  {
+    "title": "Stop Using Boring Buttons: Magnetic Spring Physics in 10 Lines",
+    "description": "Upgrade static UI buttons with tactile magnetic cursor physics and smooth spring snap-back transitions. Small micro-interactions make modern interfaces feel alive.",
+    "category": "ui-interactions",
+    "demoSlug": "magnetic-spring-button",
+    "files": [
+      "index.html",
+      "script.js",
+      "style.css"
+    ],
+    "hasWebDemo": true,
+    "livePath": "./ui-interactions/magnetic-spring-button/",
+    "codeUrl": "https://github.com/nub23gaming-collab/azmyacode-demos/tree/main/ui-interactions/magnetic-spring-button"
+  },
+  {
+    "title": "Glassmorphism Snow Globe UI Card with 3D Pointer Tilt",
+    "description": "Build an interactive Glassmorphism Snow Globe UI Card with frosted backdrop-filter blur, swirling CSS snowfall inside, and 3D pointer tilt mapping!",
+    "category": "ui-interactions",
+    "demoSlug": "snow-globe",
+    "files": [
+      "index.html",
+      "style.css"
+    ],
+    "hasWebDemo": true,
+    "livePath": "./ui-interactions/snow-globe/",
+    "codeUrl": "https://github.com/nub23gaming-collab/azmyacode-demos/tree/main/ui-interactions/snow-globe"
+  },
+  {
+    "title": "Glowing Christmas String Lights Border in Pure CSS",
+    "description": "Add glowing festive Christmas string lights to any UI card border using pure CSS nth-child selectors, custom color variables, and staggered animation delays — zero JavaScript!",
+    "category": "ui-interactions",
+    "demoSlug": "string-lights",
+    "files": [
+      "index.html",
+      "style.css"
+    ],
+    "hasWebDemo": true,
+    "livePath": "./ui-interactions/string-lights/",
+    "codeUrl": "https://github.com/nub23gaming-collab/azmyacode-demos/tree/main/ui-interactions/string-lights"
+  }
+];
+    const grid = document.getElementById('grid');
+    const searchInput = document.getElementById('search');
+    const pills = document.getElementById('pills');
+    let activeCat = 'all';
+
+    function render() {
+      const q = searchInput.value.trim().toLowerCase();
+      const filtered = DEMOS.filter((d) => {
+        const matchCat = activeCat === 'all' || d.category === activeCat;
+        const matchQ = !q || (d.title + ' ' + d.description + ' ' + d.files.join(' ')).toLowerCase().includes(q);
+        return matchCat && matchQ;
+      });
+      grid.innerHTML = filtered.map((d) => `
+        <article class="card">
+          <span class="tag">${d.category}</span>
+          <h2>${d.title}</h2>
+          <p>${d.description || ''}</p>
+          <div class="files">${d.files.map((f) => `<span>${f}</span>`).join('')}</div>
+          <div class="actions">
+            ${d.livePath ? `<a class="live" href="${d.livePath}" target="_blank" rel="noopener">Live Demo</a>` : ''}
+            <a href="${d.codeUrl}" target="_blank" rel="noopener">View Code</a>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    pills.addEventListener('click', (e) => {
+      const btn = e.target.closest('.pill');
+      if (!btn) return;
+      activeCat = btn.dataset.cat;
+      pills.querySelectorAll('.pill').forEach((p) => p.classList.toggle('active', p === btn));
+      render();
+    });
+    searchInput.addEventListener('input', render);
+    render();
+  </script>
+</body>
+</html>
