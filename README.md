@@ -1,9 +1,9 @@
 # AzmyaCode — Creative Coding & Design Engineering Demos
 
-Clean, standalone source code for YouTube Shorts & Weekly Coding Compilations on **[@azmyacode](https://www.youtube.com/@azmyacode?sub_confirmation=1)**.
+Clean, standalone source code for YouTube Shorts & Weekly Coding Compilations.
 
 - **Live Demo Gallery (GitHub Pages):** https://nub23gaming-collab.github.io/azmyacode-demos/
-- **YouTube Channel:** https://www.youtube.com/@azmyacode
+- **YouTube Channel:** [@azmyacode](https://www.youtube.com/@azmyacode?sub_confirmation=1)
 - **Total Demos:** 18
 
 ---
