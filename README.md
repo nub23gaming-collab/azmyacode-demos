@@ -25,7 +25,7 @@ Micro-interactions, glassmorphism, pointer tracking, and tactile UI experiments.
 | Demo | Files | Links |
 | :--- | :--- | :--- |
 | **How Modern Websites Build That Glowing Spotlight Card Border** | `index.html`, `script.js`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/ui-interactions/glowing-spotlight-card/) · [Code](./ui-interactions/glowing-spotlight-card) |
-| **Holographic Glassmorphism Card That Reacts to Your Cursor** | `index.html`, `script.js`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/ui-interactions/holographic-glass-card/) · [Code](./ui-interactions/holographic-glass-card) |
+| **Holographic Glassmorphism Card That Reacts to Your Cursor** | `index.html`, `script.js`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/ui-interactions/holographic-glass-card/) · [Code](./ui-interactions/holographic-glass-card) · [Watch](https://www.youtube.com/shorts/0myuRksCIOs) |
 | **Stop Using Boring Buttons: Magnetic Spring Physics in 10 Lines** | `index.html`, `script.js`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/ui-interactions/magnetic-spring-button/) · [Code](./ui-interactions/magnetic-spring-button) · [Watch](https://www.youtube.com/shorts/WWokEwKxE_o) |
 
 ## Python Algorithms
