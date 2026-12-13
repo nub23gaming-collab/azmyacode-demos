@@ -44,7 +44,7 @@ Modern reactive frontend architecture with Angular Signals and TypeScript.
 
 | Demo | Files | Links |
 | :--- | :--- | :--- |
-| **Clean Up Messy Angular State in 10 Seconds with Signals** | `state.ts` | [Code](./angular-typescript/angular-signals) |
+| **Clean Up Messy Angular State in 10 Seconds with Signals** | `state.ts` | [Code](./angular-typescript/angular-signals) · [Watch](https://www.youtube.com/shorts/y7idNPFk1r8) |
 
 ---
 
