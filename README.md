@@ -36,7 +36,7 @@ Visual algorithms, sorting races, pathfinding, and recursive geometry in Python.
 | :--- | :--- | :--- |
 | **How Game AI Finds the Shortest Path in Milliseconds (A* Visualized)** | `main.py` | [Code](./python-algorithms/astar-pathfinding) · [Watch](https://www.youtube.com/shorts/QLMa7WGyxX8) |
 | **Bubble Sort vs. Quick Sort: Watch & Listen to the Difference!** | `main.py` | [Code](./python-algorithms/bubble-vs-quick-sort) · [Watch](https://www.youtube.com/shorts/DbgXSoS2NGE) |
-| **Pure Recursion Creating Infinite Geometric Beauty (Koch Snowflake)** | `main.py` | [Code](./python-algorithms/koch-snowflake-recursion) |
+| **Pure Recursion Creating Infinite Geometric Beauty (Koch Snowflake)** | `main.py` | [Code](./python-algorithms/koch-snowflake-recursion) · [Watch](https://www.youtube.com/shorts/V_N9Ndo_IE4) |
 
 ## Angular & TypeScript
 
