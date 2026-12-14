@@ -4,7 +4,7 @@ Clean, standalone source code for YouTube Shorts & Weekly Coding Compilations.
 
 - **Live Demo Gallery (GitHub Pages):** https://nub23gaming-collab.github.io/azmyacode-demos/
 - **YouTube Channel:** [@azmyacode](https://www.youtube.com/@azmyacode?sub_confirmation=1)
-- **Released Demos:** 10 (8 scheduled)
+- **Released Demos:** 11 (7 scheduled)
 
 ---
 
@@ -14,6 +14,7 @@ Pure CSS 3D geometry, perspective transforms, and hardware-accelerated motion.
 
 | Demo | Files | Links |
 | :--- | :--- | :--- |
+| **Pure CSS 3D Rotating Christmas Tree (Zero JavaScript!)** | `index.html`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/css-3d/christmas-tree/) · [Code](./css-3d/christmas-tree) |
 | **Turn Flat HTML Text Into a 3D Neon Hologram (Pure CSS)** | `index.html`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/css-3d/neon-hologram/) · [Code](./css-3d/neon-hologram) · [Watch](https://www.youtube.com/shorts/4N2AbEKd26M) |
 | **Floating 3D Rubik's Cube in Pure CSS (Zero JavaScript!)** | `index.html`, `script.js`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/css-3d/rubiks-cube/) · [Code](./css-3d/rubiks-cube) · [Watch](https://www.youtube.com/shorts/cdqz3SMjiXg) |
 | **3D Orbiting Solar System in 30 Lines of Pure CSS Math** | `index.html`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/css-3d/solar-system/) · [Code](./css-3d/solar-system) · [Watch](https://www.youtube.com/shorts/s78BTJIL2D0) |
