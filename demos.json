@@ -101,7 +101,7 @@
       ],
       "hasWebDemo": true,
       "publishDate": "2026-12-14",
-      "youtubeUrl": null,
+      "youtubeUrl": "https://www.youtube.com/shorts/nHF0a4-yBHc",
       "released": true
     },
     {
@@ -220,7 +220,7 @@
       "hasWebDemo": true,
       "publishDate": "2026-12-15",
       "youtubeUrl": null,
-      "released": false
+      "released": true
     },
     {
       "projectSlug": "short-04-glowing-spotlight-card",
