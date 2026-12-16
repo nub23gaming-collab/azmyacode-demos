@@ -72,7 +72,7 @@
       "hasWebDemo": true,
       "publishDate": "2026-12-16",
       "youtubeUrl": null,
-      "released": false
+      "released": true
     },
     {
       "projectSlug": "2026-12-20-short-christmas-ornament",
@@ -219,7 +219,7 @@
       ],
       "hasWebDemo": true,
       "publishDate": "2026-12-15",
-      "youtubeUrl": null,
+      "youtubeUrl": "https://www.youtube.com/shorts/rnisxNsHyyA",
       "released": true
     },
     {

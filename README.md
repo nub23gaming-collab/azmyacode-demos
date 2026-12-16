@@ -4,7 +4,7 @@ Clean, standalone source code for YouTube Shorts & Weekly Coding Compilations.
 
 - **Live Demo Gallery (GitHub Pages):** https://nub23gaming-collab.github.io/azmyacode-demos/
 - **YouTube Channel:** [@azmyacode](https://www.youtube.com/@azmyacode?sub_confirmation=1)
-- **Released Demos:** 12 (6 scheduled)
+- **Released Demos:** 13 (5 scheduled)
 
 ---
 
@@ -14,6 +14,7 @@ Pure CSS 3D geometry, perspective transforms, and hardware-accelerated motion.
 
 | Demo | Files | Links |
 | :--- | :--- | :--- |
+| **Interactive 3D Christmas Gift Box Opening in Pure CSS** | `index.html`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/css-3d/3d-gift-box/) · [Code](./css-3d/3d-gift-box) |
 | **Pure CSS 3D Rotating Christmas Tree (Zero JavaScript!)** | `index.html`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/css-3d/christmas-tree/) · [Code](./css-3d/christmas-tree) · [Watch](https://www.youtube.com/shorts/nHF0a4-yBHc) |
 | **Turn Flat HTML Text Into a 3D Neon Hologram (Pure CSS)** | `index.html`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/css-3d/neon-hologram/) · [Code](./css-3d/neon-hologram) · [Watch](https://www.youtube.com/shorts/4N2AbEKd26M) |
 | **Floating 3D Rubik's Cube in Pure CSS (Zero JavaScript!)** | `index.html`, `script.js`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/css-3d/rubiks-cube/) · [Code](./css-3d/rubiks-cube) · [Watch](https://www.youtube.com/shorts/cdqz3SMjiXg) |
@@ -25,7 +26,7 @@ Micro-interactions, glassmorphism, pointer tracking, and tactile UI experiments.
 
 | Demo | Files | Links |
 | :--- | :--- | :--- |
-| **Realistic Parallax Falling Snow in Pure CSS (3 Divs Only!)** | `index.html`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/ui-interactions/falling-snow/) · [Code](./ui-interactions/falling-snow) |
+| **Realistic Parallax Falling Snow in Pure CSS (3 Divs Only!)** | `index.html`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/ui-interactions/falling-snow/) · [Code](./ui-interactions/falling-snow) · [Watch](https://www.youtube.com/shorts/rnisxNsHyyA) |
 | **How Modern Websites Build That Glowing Spotlight Card Border** | `index.html`, `script.js`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/ui-interactions/glowing-spotlight-card/) · [Code](./ui-interactions/glowing-spotlight-card) |
 | **Holographic Glassmorphism Card That Reacts to Your Cursor** | `index.html`, `script.js`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/ui-interactions/holographic-glass-card/) · [Code](./ui-interactions/holographic-glass-card) · [Watch](https://www.youtube.com/shorts/0myuRksCIOs) |
 | **Stop Using Boring Buttons: Magnetic Spring Physics in 10 Lines** | `index.html`, `script.js`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/ui-interactions/magnetic-spring-button/) · [Code](./ui-interactions/magnetic-spring-button) · [Watch](https://www.youtube.com/shorts/WWokEwKxE_o) |
