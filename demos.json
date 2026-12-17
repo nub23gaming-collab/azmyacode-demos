@@ -283,7 +283,7 @@
       "hasWebDemo": true,
       "publishDate": "2026-12-18",
       "youtubeUrl": null,
-      "released": false
+      "released": true
     },
     {
       "projectSlug": "2026-12-17-short-string-lights",
@@ -297,7 +297,7 @@
       ],
       "hasWebDemo": true,
       "publishDate": "2026-12-17",
-      "youtubeUrl": null,
+      "youtubeUrl": "https://www.youtube.com/shorts/3ccKs8Or1gY",
       "released": true
     }
   ]
