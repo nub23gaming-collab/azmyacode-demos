@@ -4,7 +4,7 @@ Clean, standalone source code for YouTube Shorts & Weekly Coding Compilations.
 
 - **Live Demo Gallery (GitHub Pages):** https://nub23gaming-collab.github.io/azmyacode-demos/
 - **YouTube Channel:** [@azmyacode](https://www.youtube.com/@azmyacode?sub_confirmation=1)
-- **Released Demos:** 15 (3 scheduled)
+- **Released Demos:** 16 (2 scheduled)
 
 ---
 
@@ -26,11 +26,12 @@ Micro-interactions, glassmorphism, pointer tracking, and tactile UI experiments.
 
 | Demo | Files | Links |
 | :--- | :--- | :--- |
+| **Candy Cane Striped Progress Bar Animation in Pure CSS** | `index.html`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/ui-interactions/candy-cane-bar/) · [Code](./ui-interactions/candy-cane-bar) |
 | **Realistic Parallax Falling Snow in Pure CSS (3 Divs Only!)** | `index.html`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/ui-interactions/falling-snow/) · [Code](./ui-interactions/falling-snow) · [Watch](https://www.youtube.com/shorts/rnisxNsHyyA) |
 | **How Modern Websites Build That Glowing Spotlight Card Border** | `index.html`, `script.js`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/ui-interactions/glowing-spotlight-card/) · [Code](./ui-interactions/glowing-spotlight-card) |
 | **Holographic Glassmorphism Card That Reacts to Your Cursor** | `index.html`, `script.js`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/ui-interactions/holographic-glass-card/) · [Code](./ui-interactions/holographic-glass-card) · [Watch](https://www.youtube.com/shorts/0myuRksCIOs) |
 | **Stop Using Boring Buttons: Magnetic Spring Physics in 10 Lines** | `index.html`, `script.js`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/ui-interactions/magnetic-spring-button/) · [Code](./ui-interactions/magnetic-spring-button) · [Watch](https://www.youtube.com/shorts/WWokEwKxE_o) |
-| **Glassmorphism Snow Globe UI Card with 3D Pointer Tilt** | `index.html`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/ui-interactions/snow-globe/) · [Code](./ui-interactions/snow-globe) |
+| **Glassmorphism Snow Globe UI Card with 3D Pointer Tilt** | `index.html`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/ui-interactions/snow-globe/) · [Code](./ui-interactions/snow-globe) · [Watch](https://www.youtube.com/shorts/-1Z_o2CMXPk) |
 | **Glowing Christmas String Lights Border in Pure CSS** | `index.html`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/ui-interactions/string-lights/) · [Code](./ui-interactions/string-lights) · [Watch](https://www.youtube.com/shorts/3ccKs8Or1gY) |
 
 ## Python Algorithms

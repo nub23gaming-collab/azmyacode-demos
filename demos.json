@@ -205,7 +205,7 @@
       "hasWebDemo": true,
       "publishDate": "2026-12-19",
       "youtubeUrl": null,
-      "released": false
+      "released": true
     },
     {
       "projectSlug": "2026-12-15-short-falling-snow",
@@ -282,7 +282,7 @@
       ],
       "hasWebDemo": true,
       "publishDate": "2026-12-18",
-      "youtubeUrl": null,
+      "youtubeUrl": "https://www.youtube.com/shorts/-1Z_o2CMXPk",
       "released": true
     },
     {
