@@ -26,7 +26,7 @@ Micro-interactions, glassmorphism, pointer tracking, and tactile UI experiments.
 
 | Demo | Files | Links |
 | :--- | :--- | :--- |
-| **Candy Cane Striped Progress Bar Animation in Pure CSS** | `index.html`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/ui-interactions/candy-cane-bar/) · [Code](./ui-interactions/candy-cane-bar) |
+| **Candy Cane Striped Progress Bar Animation in Pure CSS** | `index.html`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/ui-interactions/candy-cane-bar/) · [Code](./ui-interactions/candy-cane-bar) · [Watch](https://www.youtube.com/shorts/vnNKSd4J_C4) |
 | **Realistic Parallax Falling Snow in Pure CSS (3 Divs Only!)** | `index.html`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/ui-interactions/falling-snow/) · [Code](./ui-interactions/falling-snow) · [Watch](https://www.youtube.com/shorts/rnisxNsHyyA) |
 | **How Modern Websites Build That Glowing Spotlight Card Border** | `index.html`, `script.js`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/ui-interactions/glowing-spotlight-card/) · [Code](./ui-interactions/glowing-spotlight-card) |
 | **Holographic Glassmorphism Card That Reacts to Your Cursor** | `index.html`, `script.js`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/ui-interactions/holographic-glass-card/) · [Code](./ui-interactions/holographic-glass-card) · [Watch](https://www.youtube.com/shorts/0myuRksCIOs) |
