@@ -4,7 +4,7 @@ Clean, standalone source code for YouTube Shorts & Weekly Coding Compilations.
 
 - **Live Demo Gallery (GitHub Pages):** https://nub23gaming-collab.github.io/azmyacode-demos/
 - **YouTube Channel:** [@azmyacode](https://www.youtube.com/@azmyacode?sub_confirmation=1)
-- **Released Demos:** 17 (1 scheduled)
+- **Released Demos:** 18
 
 ---
 
@@ -14,6 +14,7 @@ Pure CSS 3D geometry, perspective transforms, and hardware-accelerated motion.
 
 | Demo | Files | Links |
 | :--- | :--- | :--- |
+| **3D Flipping Holiday Greeting Card in Pure CSS (Zero JS!)** | `index.html`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/css-3d/3d-flip-card/) · [Code](./css-3d/3d-flip-card) |
 | **Interactive 3D Christmas Gift Box Opening in Pure CSS** | `index.html`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/css-3d/3d-gift-box/) · [Code](./css-3d/3d-gift-box) · [Watch](https://www.youtube.com/shorts/w8rkFjJmIAs) |
 | **3D Glossy Christmas Bauble Ornament in Pure CSS (Sunday Bonus!)** | `index.html`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/css-3d/christmas-ornament/) · [Code](./css-3d/christmas-ornament) · [Watch](https://www.youtube.com/shorts/aR_1vnIGaNk) |
 | **Pure CSS 3D Rotating Christmas Tree (Zero JavaScript!)** | `index.html`, `style.css` | [Live Demo](https://nub23gaming-collab.github.io/azmyacode-demos/css-3d/christmas-tree/) · [Code](./css-3d/christmas-tree) · [Watch](https://www.youtube.com/shorts/nHF0a4-yBHc) |
